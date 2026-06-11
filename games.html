@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Old Dream — Lore</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="page-transition-overlay" id="pageOverlay"></div>
+  <header>
+    <img src="images/Logo.png" alt="The Old Dream Logo" />
+    <p>The one from the prophecy</p>
+  </header>
+
+  <!-- NAVIGATION -->
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="members.php">Members</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="shop.php">Items</a></li>
+    <li><a href="leaderboard.html">Leaderboard</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<!-- ACCESSIBILITY TOOLBAR -->
+<div class="accessibility-bar" role="toolbar" aria-label="Accessibility options">
+  <button class="access-btn" id="ttsBtn" onclick="toggleTTS()"
+    title="Text to Speech" aria-label="Toggle text to speech">
+    🔊 Read Aloud
+  </button>
+  <button class="access-btn" id="contrastBtn" onclick="toggleContrast()"
+    title="High Contrast" aria-label="Toggle high contrast mode">
+    ◐ High Contrast
+  </button>
+</div>
+  <main>
+
+    
+    <!-- NO GAME SELECTED MESSAGE -->
+    <section class="no-game-section" id="noGameSection" style="display:none;">
+      <div class="no-game-box">
+        <h2>No Game Selected</h2>
+        <p>Return to the home page and select your game to unlock the lore.</p>
+        <a href="index.html" class="join-btn" style="display:inline-block; margin-top:20px; text-decoration:none;">
+          Return to Home
+        </a>
+      </div>
+    </section>
+
+    <!-- ELDEN RING LORE -->
+    <section class="lore-section" id="eldenringLore" style="display:none;">
+
+      <!-- Hero Banner -->
+      <div class="lore-hero" style="background-image: url('images/fireBG.png');">
+        <div class="lore-hero-overlay"></div>
+        <div class="lore-hero-content">
+          <h1>Elden Ring</h1>
+          <p class="lore-subtitle">The Lord of the Frenzied Flame</p>
+        </div>
+      </div>
+
+      <!-- Lore Text -->
+      <div class="lore-content">
+
+        <div class="lore-block">
+          <div class="lore-text">
+            <h2>The Frenzied Flame</h2>
+            <p>
+              Deep beneath the Erdtree lies a secret that the Golden Order dare not speak — 
+              the Frenzied Flame. A primordial chaos older than the Elden Ring itself, 
+              it seeks to burn away all that exists, returning the world to its original 
+              state of formless fire. Those who hear its call are marked forever, 
+              their eyes burning with a yellow glow that cannot be extinguished.
+            </p>
+            <p>
+              The Three Fingers, twisted counterparts to the Two Fingers who serve the 
+              Greater Will, are the conduit through which the Frenzied Flame passes 
+              into the world. To touch them is to become the Lord of Chaos — a destiny 
+              that cannot be undone without the help of Miquella's needle.
+            </p>
+          </div>
+          <div class="lore-image">
+            <img src="images/fire.jpg" alt="The Frenzied Flame" />
+          </div>
+        </div>
+
+        <div class="lore-block reverse">
+          <div class="lore-text">
+            <h2>The Shattering</h2>
+            <p>
+              When Queen Marika shattered the Elden Ring, the demigods who held 
+              the Great Runes descended into war. The Shattering tore the Lands Between 
+              apart as each demigod sought to claim enough power to mend the Ring 
+              on their own terms. Factions rose and fell, alliances were broken, 
+              and countless lives were lost in the pursuit of power that none 
+              could fully grasp.
+            </p>
+            <p>
+              It is into this broken world that the Tarnished return — called back 
+              by Grace to seek the Elden Ring, become Elden Lord, and bring order 
+              to a land consumed by chaos. But order is not the only path. 
+              The Frenzied Flame offers another ending — one of magnificent destruction.
+            </p>
+          </div>
+          <div class="lore-image">
+            <img src="images/fireBG.png" alt="The Shattering" />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Key Characters -->
+      <div class="lore-characters">
+        <h2>Key Characters</h2>
+        <div class="characters-grid">
+
+          <div class="character-card">
+            <img src="images/malenia.jpg" alt="Malenia" />
+            <h3>Malenia</h3>
+            <p>Blade of Miquella. Cursed by the Rot, she blooms even in defeat.</p>
+          </div>
+
+          <div class="character-card">
+            <img src="images/radahn.jpg" alt="Radahn" />
+            <h3>Radahn</h3>
+            <p>Starscourge. General who held the stars in place through sheer will.</p>
+          </div>
+
+          <div class="character-card">
+            <img src="images/melina.jpg" alt="Melina" />
+            <h3>Melina</h3>
+            <p>Daughter of the Erdtree. She offers to be your kindling at the end.</p>
+          </div>
+
+          <div class="character-card">
+            <img src="images/godfrey.jpg" alt="Godfrey" />
+            <h3>Godfrey</h3>
+            <p>First Elden Lord. The first Tarnished, now returned for the Ring.</p>
+          </div>
+
+          <div class="character-card">
+            <img src="images/godwyn.jpg" alt="Godwyn" />
+            <h3>Godwyn</h3>
+            <p>The Golden. First demigod to die — his death triggered everything.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+   <!-- BLOODBORNE LORE -->
+<section class="lore-section" id="bloodborneLore" style="display:none;">
+
+  <!-- Hero Banner -->
+  <div class="lore-hero" style="background-image: url('images/BG.png');">
+    <div class="lore-hero-overlay"></div>
+    <div class="lore-hero-content">
+      <h1>Bloodborne</h1>
+      <p class="lore-subtitle">Fear the Old Blood</p>
+    </div>
+  </div>
+
+  <!-- Lore Content -->
+  <div class="lore-content">
+
+    <!-- Block 1 — Yharnam & The Hunt -->
+    <div class="lore-block">
+      <div class="lore-text">
+        <h2>Yharnam & The Hunt</h2>
+        <p>
+          Yharnam is a city of gothic grandeur and festering rot — a place 
+          where towering cathedrals cast long shadows over cobblestone streets 
+          slicked with rain and blood. Once a jewel of civilization, Yharnam 
+          became famous across the world for its miraculous blood ministration, 
+          a medical treatment said to cure any ailment. Pilgrims travelled 
+          from distant lands seeking healing, and for a time, they found it.
+        </p>
+        <p>
+          But healing came at a price no one spoke of openly. Every night, 
+          when the fog rolls in and the bells begin to toll, the Hunt begins. 
+          Hunters — those who have drunk deeply of the old blood — take to 
+          the streets to cull the beasts that were once their neighbours, 
+          their family, their friends. The Hunt never truly ends. 
+          It only pauses until the next night of blood.
+        </p>
+      </div>
+      <div class="lore-image">
+        <img src="images/BG.png" alt="Yharnam at night" />
+      </div>
+    </div>
+
+    <!-- Block 2 — The Blood & The Plague -->
+    <div class="lore-block reverse">
+      <div class="lore-text">
+        <h2>The Blood & The Plague</h2>
+        <p>
+          The source of Yharnam's miraculous blood was discovered deep beneath 
+          the city in the Pthumerian labyrinth — ancient ruins predating 
+          civilization itself, where the remains of Great Ones were found 
+          alongside their transcendent knowledge. The Healing Church, 
+          founded by the scholar Laurence and his mentor Willem, harvested 
+          this blood and distributed it to the masses.
+        </p>
+        <p>
+          What they did not tell the people was the truth that lurked beneath 
+          the miracle. The old blood carried within it a creeping madness — 
+          the scourge of the beast. Those who consumed too much, who let 
+          the blood run too deep into their veins, began to change. 
+          Nails became claws. Minds became animal. The plague of beasts 
+          spread through Yharnam like fire through dry wood, and the 
+          Healing Church responded not with a cure but with more hunters, 
+          more fire, more blood.
+        </p>
+      </div>
+      <div class="lore-image">
+        <img src="images/plague.jpg" alt="The Blood Plague" style="object-position: center 10%;" />
+      </div>
+    </div>
+
+    <!-- Block 3 — The Horrors & State of the People -->
+    <div class="lore-block">
+      <div class="lore-text">
+        <h2>The Horrors & The People</h2>
+        <p>
+          The citizens of Yharnam live in a state of collective denial and 
+          creeping despair. Behind locked doors and boarded windows they 
+          huddle together, clutching torches and weapons, whispering prayers 
+          to a God that no longer answers. Some have formed mobs — burning 
+          anything that moves, turning on each other in their paranoia. 
+          Others have simply given in, drinking deeper of the blood until 
+          the transformation takes them completely.
+        </p>
+        <p>
+          The children are the most haunting. Locked away for their own 
+          protection, some have already begun to change — their eyes 
+          reflecting a knowledge no child should possess. The orphans 
+          of Iosefka's clinic wander the corridors, pale and silent, 
+          while above them the adults tear each other apart in the streets.
+          Yharnam is not merely a city under siege — it is a city that 
+          has already lost. Its people are the walking remnants of a 
+          civilization that chose power over wisdom and paid the ultimate price.
+        </p>
+      </div>
+      <div class="lore-image">
+        <img src="images/horror.jpg" alt="The horrors of Yharnam" />
+      </div>
+    </div>
+
+    <!-- Block 4 — The Great Ones & Cosmic Horror -->
+    <div class="lore-block reverse">
+      <div class="lore-text">
+        <h2>The Great Ones & Cosmic Horror</h2>
+        <p>
+          Beyond the beast plague, beyond the Healing Church, beyond even 
+          the ancient Pthumerian civilization lies the true horror of 
+          Bloodborne — the Great Ones. These are beings of incomprehensible 
+          power and alien consciousness, existing in dimensions that human 
+          minds were never meant to perceive. They are neither good nor evil 
+          by any human measure — they simply are, vast and indifferent, 
+          their very presence enough to shatter sanity.
+        </p>
+        <p>
+          The scholars of Byrgenwerth, led by Master Willem, sought to 
+          elevate human consciousness to the level of the Great Ones — 
+          to gain eyes on the inside and transcend mortal limitation. 
+          What they found instead was that some doors, once opened, 
+          cannot be closed. Rom the Vacuous Spider guards a secret 
+          that keeps the nightmare contained. When she falls, the 
+          true night begins — and the boundary between the waking 
+          world and the dream of the Great Ones dissolves completely.
+        </p>
+      </div>
+      <div class="lore-image">
+        <img src="images/great.jpg" alt="The Great Ones" />
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TWO ENDINGS -->
+  <div class="lore-endings">
+    <h2>Two Fates Await</h2>
+    <p class="endings-subtitle">The night of the hunt ends — but how it ends is your choice</p>
+
+    <div class="endings-grid">
+
+      <div class="ending-card">
+        <img src="images/moonpresence.png" alt="Moon Presence Ending" />
+        <div class="ending-content">
+          <h3>Captive of the Dream</h3>
+          <p>
+            Surrender to the Moon Presence — the Great One that orchestrated 
+            the entire night of the hunt. Consumed and bound to the dream, 
+            you become the next hunter to endlessly repeat the cycle. 
+            The nightmare continues, the blood flows on, and Yharnam 
+            remains trapped in its eternal, bloody ritual. 
+            Some chains cannot be seen until it is too late to break them.
+          </p>
+        </div>
+      </div>
+
+      <div class="ending-card">
+        <img src="images/yharnamsunrise.png" alt="Yharnam Sunrise Ending" />
+        <div class="ending-content">
+          <h3>Yharnam Sunrise</h3>
+          <p>
+            Refuse the dawn. Walk away from the dream as it crumbles. 
+            The Hunter steps out into the first light of morning, 
+            leaving behind the nightmare, the blood, the Great Ones 
+            and all their terrible gifts. Yharnam breathes its last 
+            in the golden light and the hunt — at last — is over. 
+            Not with transcendence. Not with power. 
+            Simply with the quiet grace of survival.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Key Characters -->
+  <div class="lore-characters">
+    <h2>Souls of Yharnam</h2>
+    <div class="characters-grid">
+
+      <div class="character-card">
+        <img src="images/thedoll.jpeg" alt="The Doll" />
+        <h3>The Doll</h3>
+        <p>Created by Gehrman. She tends the dream and offers her prayers to hunters.</p>
+      </div>
+
+      <div class="character-card">
+        <img src="images/ladymaria.jpeg" alt="Lady Maria" />
+        <h3>Lady Maria</h3>
+        <p>Finest student of Gehrman. She guards a secret she could not bear to keep.</p>
+      </div>
+
+      <div class="character-card">
+        <img src="images/losefka.jpeg" alt="Losefka" />
+        <h3>Losefka</h3>
+        <p>A doctor of Yharnam whose clinic became a sanctuary — and then something else.</p>
+      </div>
+
+      <div class="character-card">
+        <img src="images/queenyharnam.jpeg" alt="Queen Yharnam" />
+        <h3>Queen Yharnam</h3>
+        <p>Ancient Pthumerian queen. Her blood was the first. Her curse the deepest.</p>
+      </div>
+
+      <div class="character-card">
+        <img src="images/micolash.jpeg" alt="Micolash" />
+        <h3>Micolash</h3>
+        <p>Host of the Nightmare. He sought the wisdom of the Great Ones and lost his mind.</p>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+  </main>
+
+  <footer>
+    <p>Follow us: Discord | Twitch | YouTube</p>
+    <p>We acknowledge the Traditional Owners of the land on which this website
+    was created and pay our respects to Elders past and present.</p>
+    <p>&copy; 2025 The Old Dream. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/games.js"></script>
+
+</body>
+</html>

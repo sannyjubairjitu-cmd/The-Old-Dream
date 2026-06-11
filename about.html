@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Old Dream — About</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="page-transition-overlay" id="pageOverlay"></div>
+
+  <header>
+    <img src="images/Logo.png" alt="The Old Dream Logo" />
+    <p>The one from the prophecy</p>
+  </header>
+
+ <!-- NAVIGATION -->
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="members.php">Members</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="shop.php">Items</a></li>
+    <li><a href="leaderboard.html">Leaderboard</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<!-- ACCESSIBILITY TOOLBAR -->
+<div class="accessibility-bar" role="toolbar" aria-label="Accessibility options">
+  <button class="access-btn" id="ttsBtn" onclick="toggleTTS()"
+    title="Text to Speech" aria-label="Toggle text to speech">
+    🔊 Read Aloud
+  </button>
+  <button class="access-btn" id="contrastBtn" onclick="toggleContrast()"
+    title="High Contrast" aria-label="Toggle high contrast mode">
+    ◐ High Contrast
+  </button>
+</div>
+  <main>
+
+    <section class="page-title">
+      <h1>About <span>The Old Dream</span></h1>
+      <p>The story behind the brotherhood</p>
+    </section>
+
+    <div class="accessibility-bar" role="toolbar" aria-label="Accessibility options">
+      <button class="access-btn" id="ttsBtn" onclick="toggleTTS()"
+        title="Text to Speech" aria-label="Toggle text to speech">
+        🔊 Read Aloud
+      </button>
+      <button class="access-btn" id="contrastBtn" onclick="toggleContrast()"
+        title="High Contrast" aria-label="Toggle high contrast mode">
+        ◐ High Contrast
+      </button>
+      <button class="access-btn" id="keyboardBtn" onclick="toggleKeyboardHints()"
+        title="Keyboard Navigation" aria-label="Show keyboard navigation hints">
+        ⌨ Keyboard Nav
+      </button>
+    </div>
+
+    <div class="keyboard-hints" id="keyboardHints" style="display:none;">
+      <h4>Keyboard Navigation</h4>
+      <ul>
+        <li><strong>Tab</strong> — Move between links and buttons</li>
+        <li><strong>Enter / Space</strong> — Activate a button or link</li>
+        <li><strong>Shift + Tab</strong> — Move backwards</li>
+        <li><strong>Esc</strong> — Close any open modal</li>
+      </ul>
+    </div>
+
+    <section class="about-section" id="aboutContent">
+
+      <div class="about-block">
+        <h2>Our Story</h2>
+        <p>
+          The Old Dream was born from a shared passion for the dark, intricate worlds 
+          crafted by FromSoftware. Two hunters, united by their love of Elden Ring and 
+          Bloodborne, forged a brotherhood that welcomes all who dare to face the darkness. 
+          We are not just a clan — we are a community of storytellers, strategists, and 
+          survivors who find meaning in the struggle.
+        </p>
+      </div>
+
+      <div class="about-block">
+        <h2>Our Mission</h2>
+        <p>
+          Our mission is to create an inclusive, welcoming space for all players regardless 
+          of skill level, background, or experience. We believe that every hunter has a story 
+          worth telling. The Old Dream is committed to respectful, supportive gameplay and 
+          community engagement for all people.
+        </p>
+      </div>
+
+      <div class="about-block">
+        <h2>Our Values</h2>
+        <ul class="values-list">
+          <li>Respect for all players regardless of skill or background</li>
+          <li>Inclusive language and welcoming culture</li>
+          <li>Support for new and experienced hunters alike</li>
+          <li>Honest, fair play in all raids and tournaments</li>
+          <li>Celebrating diversity within our community</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section class="founders-section">
+      <h2>Meet the Founders</h2>
+      <p class="founders-subtitle">The two hunters who started it all</p>
+
+      <div class="founders-cards">
+
+        <div class="founder-card">
+          <img src="images/jitu.jpg" alt="Founder Sanny Jubair Jitu" />
+          <h3>Sanny Jubair Jitu</h3>
+          <span class="founder-role">Co-Founder & Lead Developer</span>
+          <p class="founder-bio">
+            A devoted hunter of the Old Dream, Jitu brings the vision and technical 
+            mastery that built this clan from the ground up. His dedication to the 
+            lore and community is unmatched.
+          </p>
+        </div>
+
+        <div class="founder-card">
+          <img src="images/anas.jpg" alt="Founder Anas Ahmed" />
+          <h3>Anas Ahmed</h3>
+          <span class="founder-role">Co-Founder & Creative Director</span>
+          <p class="founder-bio">
+            Anas shapes the identity and soul of The Old Dream. His creative eye 
+            and passion for dark fantasy have defined the aesthetic and spirit 
+            of everything we stand for.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <h2>Find Us</h2>
+      <div class="contact-links">
+        <a href="#" class="contact-link" aria-label="Join our Discord server">
+          Discord — TheOldDream#0001
+        </a>
+        <a href="#" class="contact-link" aria-label="Watch us on Twitch">
+          Twitch — /theolddream
+        </a>
+        <a href="#" class="contact-link" aria-label="Watch us on YouTube">
+          YouTube — The Old Dream
+        </a>
+        <a href="mailto:theolddream@gmail.com" class="contact-link"
+          aria-label="Send us an email">
+          Email — theolddream@gmail.com
+        </a>
+      </div>
+    </section>
+
+    <section class="acknowledgement-section">
+      <p>
+        We acknowledge the Traditional Owners of the lands on which we live, work, 
+        and play, and pay our respects to Elders past and present. We recognise 
+        their continuing connection to land, waters, and community.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Follow us: Discord | Twitch | YouTube</p>
+    <p>We acknowledge the Traditional Owners of the land on which this website
+    was created and pay our respects to Elders past and present.</p>
+    <p>&copy; 2025 The Old Dream. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/about.js"></script>
+
+</body>
+</html>

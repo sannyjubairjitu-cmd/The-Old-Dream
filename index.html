@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Old Dream</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="page-transition-overlay" id="pageOverlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <img src="images/Logo.png" alt="The Old Dream Logo" />
+    <p>The one from the prophecy</p>
+  </header>
+
+  <!-- NAVIGATION -->
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="members.php">Members</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="shop.php">Items</a></li>
+    <li><a href="leaderboard.html">Leaderboard</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+</nav>
+
+<!-- ACCESSIBILITY TOOLBAR -->
+<div class="accessibility-bar" role="toolbar" aria-label="Accessibility options">
+  <button class="access-btn" id="ttsBtn" onclick="toggleTTS()"
+    title="Text to Speech" aria-label="Toggle text to speech">
+    🔊 Read Aloud
+  </button>
+  <button class="access-btn" id="contrastBtn" onclick="toggleContrast()"
+    title="High Contrast" aria-label="Toggle high contrast mode">
+    ◐ High Contrast
+  </button>
+</div>
+  <main>
+
+    <div class="hero-section">
+      <section class="intro-section">
+        <h1>Welcome to <span>The Old Dream</span></h1>
+        <p>A brotherhood forged in darkness. Choose your path and enter the dream.</p>
+      </section>
+
+      <section class="carousel-section">
+        <div class="carousel-bg" id="carouselBg"></div>
+        <div class="carousel-wrapper" id="carouselWrapper">
+
+          <div class="game-card side" id="card-0"
+            onclick="selectCard(0)"
+            onmouseenter="hoverCard(0)"
+            onmouseleave="unhoverCard()">
+            <img src="images/eldenring.jpg" alt="Elden Ring" />
+            <div class="card-label">Elden Ring</div>
+          </div>
+
+          <div class="game-card side" id="card-1"
+            onclick="selectCard(1)"
+            onmouseenter="hoverCard(1)"
+            onmouseleave="unhoverCard()">
+            <img src="images/bloodborne.jpg" alt="Bloodborne" />
+            <div class="card-label">Bloodborne</div>
+          </div>
+
+          <div class="game-card side plus-card" id="card-2"
+            onclick="showUnavailable()">
+            <div class="plus-icon">+</div>
+            <div class="card-label">Add Game</div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <section class="video-section" id="videoSection">
+      <video id="gameVideo" loop controls>
+        <source src="" type="video/mp4" />
+      </video>
+    </section>
+
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal-box">
+        <p>Sorry, this feature is currently unavailable.</p>
+        <button onclick="closeModal()">OK</button>
+      </div>
+    </div>
+
+    <section class="info-section">
+      <div class="info-paragraph">
+        <h2>The Brotherhood</h2>
+        <p>
+          The Old Dream is a clan forged in the fires of forgotten worlds. 
+          We are hunters, wanderers, and warriors who seek glory in the darkest 
+          corners of fantasy. United by prophecy, bound by blood — we do not 
+          merely play the game, we become the legend.
+        </p>
+      </div>
+
+      <div class="info-lists">
+        <div class="list-block">
+          <h3>How to Join</h3>
+          <ol>
+            <li>Create your account using the Join The Dream button</li>
+            <li>Select your chosen game — Elden Ring or Bloodborne</li>
+            <li>Complete the initiation trial in your selected game</li>
+            <li>Submit your proof of trial to a clan officer</li>
+            <li>Receive your rank and welcome to the brotherhood</li>
+          </ol>
+        </div>
+
+        <div class="list-block">
+          <h3>What We Offer</h3>
+          <ul>
+            <li>Dedicated clan members across all time zones</li>
+            <li>Weekly co-op raids and PvP tournaments</li>
+            <li>Exclusive lore discussions and game guides</li>
+            <li>A ranked leaderboard system for top hunters</li>
+            <li>A welcoming community for all skill levels</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="join-section">
+      <button class="join-btn" onclick="openAuthModal()">Join The Dream</button>
+    </section>
+
+    <div class="modal-overlay" id="authModal">
+      <div class="modal-box auth-modal">
+
+        <div class="auth-tabs">
+          <button class="tab-btn active" id="signinTab" onclick="switchTab('signin')">Sign In</button>
+          <button class="tab-btn" id="signupTab" onclick="switchTab('signup')">Sign Up</button>
+        </div>
+
+        <form id="signinForm" onsubmit="handleSignIn(event)">
+          <h2>Welcome Back</h2>
+          <div class="form-group">
+            <label for="signinEmail">Email</label>
+            <input type="text" id="signinEmail" placeholder="Enter your email" />
+            <span class="error" id="signinEmailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="signinPassword">Password</label>
+            <input type="password" id="signinPassword" placeholder="Enter your password" />
+            <span class="error" id="signinPasswordError"></span>
+          </div>
+          <button type="submit" class="submit-btn">Sign In</button>
+        </form>
+
+        <form id="signupForm" style="display:none;" onsubmit="handleSignUp(event)">
+          <h2>Join The Dream</h2>
+          <div class="form-group">
+            <label for="signupUsername">Username</label>
+            <input type="text" id="signupUsername" placeholder="Choose a username" />
+            <span class="error" id="signupUsernameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input type="text" id="signupEmail" placeholder="Enter your email" />
+            <span class="error" id="signupEmailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" placeholder="Min 8 characters" />
+            <span class="error" id="signupPasswordError"></span>
+          </div>
+          <div class="form-group">
+            <label for="signupConfirm">Confirm Password</label>
+            <input type="password" id="signupConfirm" placeholder="Repeat your password" />
+            <span class="error" id="signupConfirmError"></span>
+          </div>
+          <button type="submit" class="submit-btn">Create Account</button>
+        </form>
+
+        <button class="modal-close" onclick="closeAuthModal()">✕</button>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Follow us: Discord | Twitch | YouTube</p>
+    <p>We acknowledge the Traditional Owners of the land on which this website
+    was created and pay our respects to Elders past and present.</p>
+    <p>&copy; 2025 The Old Dream. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
